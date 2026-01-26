@@ -2,10 +2,11 @@
   margin: 0;
   padding: 0;
 }
-#body {
+body {
   font-family: "Inter", sans-serif;
   font-optical-sizing: auto;
 }
+
 nav {
   width: 76%;
   max-width: 1600px;
@@ -45,40 +46,203 @@ nav .nav-button {
   border-radius: 4px;
   color: #ffffff;
 }
-
+#green-font {
+  color: #30b868;
+}
+.hero-container {
+  align-items: center;
+  text-align: center;
+  /* border: 2px solid blueviolet; */
+}
 .banner {
   /* width: 76%; */
-  width: 1600px;
+  width: 100%;
+  max-width: 1600px;
   height: 674px;
-  border: 2px solid red;
+  /* border: 2px solid red; */
   background-image: url("./B13-A01-Knowledge-Vault/assets/hero-bg.png");
   text-align: center;
   /* align-items: center; */
   /* padding: 70px 120px 134px 120px; */
-  
+  /* gap: 32px; */
 }
-.image-text{
-  border: 2px solid black;
-  width: 770px;
-  height: 379px;
+
+.image-text {
+  max-width: 770px;
+  margin: auto;
+  padding-top: 120px;
+}
+#button-1 {
+  padding: 8px 12px 8px 34px;
+  color: #30b868;
+  background-color: #ffffff;
+  justify-content: center;
+  margin-bottom: 12px;
+  width: 229px;
+  height: 35px;
+  border: none;
+  border-radius: 1000px;
+}
+
+.head-text {
+  /* gap: 32px; */
   align-items: center;
-
 }
-.image-text .head-text {
-  width: 770px;
-  height: 295px;
-  border: 2px solid #30b868;
 
-  /* padding:; */
-}
-.image-text .head-text #head-inside {
+.banner .image-text .head-text #head-inside {
   width: 770px;
   height: 168px;
-  border: 2px solid blue;
+  /* border: 2px solid blue; */
   opacity: 0.9;
   color: #ffffff;
   text-align: center;
   font-size: 72px;
   font-weight: 700;
+  line-height: 84px;
+  text-align: center;
+  /* margin: 166.5px 415px 339.5px 415px; */
+  gap: 32px;
+}
+.banner .image-text .head-text #para-text {
+  /* border: 2px solid green; */
+  margin-top: 16px;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 24px;
+  text-align: center;
+  color: #ffffff;
+  gap: 32px;
+  /* margin: 350.5px 415px 263.5px 415px; */
+}
+.button-style {
+  margin-top: 32px;
+  gap: 16px;
+  display: flex;
+  justify-content: center;
+  /* 
+  border: 2px solid orangered; */
+}
+#buttons-2 {
+  padding: 16px 46px 16px 16px;
+  color: #ffffff;
+  background-color: #30b868;
+  border: none;
+  width: 251px;
+  height: 52px;
+  border-radius: 4px;
+  gap: 10px;
+}
+#buttons-3 {
+  width: 198px;
+  height: 52px;
+  border-radius: 4px;
+  gap: 10px;
+
+  color: #ffffff;
+  border: 1px solid white;
+  background-color: transparent;
+  padding: 16px 16px 16px 46px;
+}
+.apps {
+  width: 1360px;
+  /* max-width: 1360px; */
+  height: 152px;
+  /* border: 2px solid red; */
+  gap: 16;
+  margin-left: 120px;
+  margin-right: 120px;
+  text-align: center;
+}
+#head-apps {
+  width: 1360px;
+
+  font-style: Bold;
+  font-size: 48px;
+  font-weight: 700;
+  padding-top: 68px;
+
+  /* margin: auto; */
+
+  /* border: 2px solid yellow; */
+  /* bottom: 0px; */
+}
+#paragraph {
+  color: #627382;
+
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+
+  text-align: center;
+}
+
+
+.skill-box{
   
+  /* border: 2px solid blue; */
+  width:1360px;
+  /* max-width: 1600px; */
+  display: flex;
+  justify-content: space-around;
+  margin-top: 44px;
+  margin-left: 120px;
+  margin-right: 562px;
+  gap:24px;
+  /* align-items: center; */
+  
+}
+.skill-card{
+  width: 322px;
+  height: 300px;
+  /* border: 2px solid red; */
+  box-shadow: 0px 6px 50px 0 #aaa8a8;
+  /* align-items: center; */
+
+  
+  
+  
+
+
+}
+#image-logo {
+  background-color: #f95555;
+  width: 32px;
+  height: 32px;
+  padding: 14.04px 13.91px 13.96px 14.09px;
+  /* padding: 1.5px 2.49px 1.5px 2.49px; */
+  border-radius: 90%;
+  margin-top: 69.5px;
+}
+h3{
+  width: 274px;
+  /* height: 29px; */
+  font-size: 24px;
+  font-weight: 600;
+  text-align: center;
+  line-height: 29px;
+  margin-bottom: 16px;
+  /* border: 2px solid red; */
+  margin: 16px 24px 0px 24px;
+}
+#text-paragraph{
+  margin-top: 16px;
+  /* margin-bottom: 21.5px; */
+  margin-left: 24px;
+  margin-right: 24px;
+  /* border: 2px solid green; */
+
+
+}
+.structure-design{
+  display: flex;
+  margin: 120px;
+  gap: 60px;
+  align-items: center;
+  width: 85%;
+  max-width: 1360px;
+}
+.structure-text{
+
+  display: flex;
+  /* line-height: ; */
 }
