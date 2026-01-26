@@ -8,7 +8,7 @@ body {
 }
 
 nav {
-  width: 76%;
+  width: 86%;
   max-width: 1600px;
   height: 92px;
   /* border: 2px solid black; */
@@ -34,7 +34,7 @@ nav .nav-links {
 nav .nav-links li a {
   text-decoration: none;
   color: #000000;
-  font-size: 16px;
+  font-size: 16;
   font-weight: 500;
   line-height: 34px;
 }
@@ -45,6 +45,7 @@ nav .nav-button {
   border: none;
   border-radius: 4px;
   color: #ffffff;
+  cursor: pointer;
 }
 #green-font {
   color: #30b868;
@@ -58,7 +59,8 @@ nav .nav-button {
   /* width: 76%; */
   width: 100%;
   max-width: 1600px;
-  height: 674px;
+  /* height: 674px; */
+  padding-bottom: 179.5px;
   /* border: 2px solid red; */
   background-image: url("./B13-A01-Knowledge-Vault/assets/hero-bg.png");
   text-align: center;
@@ -82,6 +84,7 @@ nav .nav-button {
   height: 35px;
   border: none;
   border-radius: 1000px;
+  cursor: pointer;
 }
 
 .head-text {
@@ -91,7 +94,7 @@ nav .nav-button {
 
 .banner .image-text .head-text #head-inside {
   width: 770px;
-  height: 168px;
+  /* height: 168px; */
   /* border: 2px solid blue; */
   opacity: 0.9;
   color: #ffffff;
@@ -106,7 +109,7 @@ nav .nav-button {
 .banner .image-text .head-text #para-text {
   /* border: 2px solid green; */
   margin-top: 16px;
-  font-size: 18px;
+  font-size: 18;
   font-weight: 400;
   line-height: 24px;
   text-align: center;
@@ -123,7 +126,7 @@ nav .nav-button {
   border: 2px solid orangered; */
 }
 #buttons-2 {
-  padding: 16px 46px 16px 16px;
+  /* padding: 16px 46px 16px 16px; */
   color: #ffffff;
   background-color: #30b868;
   border: none;
@@ -131,17 +134,18 @@ nav .nav-button {
   height: 52px;
   border-radius: 4px;
   gap: 10px;
+  cursor: pointer;
 }
 #buttons-3 {
   width: 198px;
   height: 52px;
   border-radius: 4px;
   gap: 10px;
-
+  cursor: pointer;
   color: #ffffff;
   border: 1px solid white;
   background-color: transparent;
-  padding: 16px 16px 16px 46px;
+  /* padding: 16px 16px 16px 46px; */
 }
 .apps {
   width: 1360px;
@@ -157,7 +161,7 @@ nav .nav-button {
   width: 1360px;
 
   font-style: Bold;
-  font-size: 48px;
+  font-size: 48;
   font-weight: 700;
   padding-top: 68px;
 
@@ -169,40 +173,31 @@ nav .nav-button {
 #paragraph {
   color: #627382;
 
-  font-size: 16px;
+  font-size: 16;
   font-weight: 400;
   line-height: 20px;
 
   text-align: center;
 }
 
-
-.skill-box{
-  
+.skill-box {
   /* border: 2px solid blue; */
-  width:1360px;
+  width: 1360px;
   /* max-width: 1600px; */
   display: flex;
   justify-content: space-around;
   margin-top: 44px;
   margin-left: 120px;
   margin-right: 562px;
-  gap:24px;
+  gap: 24px;
   /* align-items: center; */
-  
 }
-.skill-card{
+.skill-card {
   width: 322px;
   height: 300px;
   /* border: 2px solid red; */
   box-shadow: 0px 6px 50px 0 #aaa8a8;
   /* align-items: center; */
-
-  
-  
-  
-
-
 }
 #image-logo {
   background-color: #f95555;
@@ -213,10 +208,10 @@ nav .nav-button {
   border-radius: 90%;
   margin-top: 69.5px;
 }
-h3{
+h3 {
   width: 274px;
   /* height: 29px; */
-  font-size: 24px;
+  font-size: 24;
   font-weight: 600;
   text-align: center;
   line-height: 29px;
@@ -224,25 +219,154 @@ h3{
   /* border: 2px solid red; */
   margin: 16px 24px 0px 24px;
 }
-#text-paragraph{
+#text-paragraph {
   margin-top: 16px;
   /* margin-bottom: 21.5px; */
   margin-left: 24px;
   margin-right: 24px;
   /* border: 2px solid green; */
-
-
 }
-.structure-design{
+.main-structure {
+  /* border: 2px solid red; */
   display: flex;
-  margin: 120px;
-  gap: 60px;
-  align-items: center;
+  padding: 120px;
   width: 85%;
   max-width: 1360px;
 }
-.structure-text{
-
+.structure-design {
   display: flex;
+  margin: 60px;
+  /* gap: 60px; */
+  align-items: center;
+  /* width: 85%;
+  max-width: 1360px; */
+  /* border: 2px solid green; */
+  /* border: 2px solid red; */
+}
+.structure-text {
+  /* display: flex; */
   /* line-height: ; */
+  /* margin-left: 60px; */
+  margin-top: 110px;
+  margin-bottom: 110px;
+  margin-left: 60px;
+  /* border: 2px solid rebeccapurple; */
+
+  gap: 40;
+  justify-content: left;
+}
+h5 {
+  font-size: 16;
+  font-weight: 500;
+  line-height: 20px;
+  color: #469165;
+}
+#head-structure {
+  font-weight: 700;
+  font-size: 48;
+  line-height: 58px;
+  margin-top: 16px;
+}
+#head-paragraph {
+  color: #627382;
+  font-size: 16;
+  font-weight: 400;
+  line-height: 20px;
+  margin-top: 16px;
+}
+.distance {
+  margin-top: 40px;
+}
+.checkpoints {
+  display: flex;
+  font-size: 16;
+  font-weight: 500;
+  line-height: 20px;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+.Last-section {
+  background-color: #f7f6f2;
+
+  width: 85%;
+  max-width: 1360px;
+  margin: 2px 120px 120px 120px;
+  padding: 80px 40px 80px 40px;
+  /* align-items: center; */
+  /* justify-content:space-between; */
+}
+.ready-text {
+  /* border: 2px solid red; */
+  text-align: center;
+  font-size: 40;
+  font-weight: 700;
+  line-height: 48px;
+  margin-bottom: 16px;
+}
+.middle-button {
+  align-items: center;
+}
+#buttons-4 {
+  color: #ffffff;
+  background-color: #30b868;
+  border: none;
+  width: 251px;
+  height: 52px;
+  border-radius: 4px;
+  gap: 10px;
+  padding: 12px 16px 12px 16px;
+  /* justify-content: center; */
+  margin-left: 543px;
+  margin-right: 543px;
+  margin-bottom: 16px;
+  cursor: pointer;
+}
+.mid {
+  margin-top: 24px;
+
+  /* center; align-items:  */
+  justify-content: center;
+  align-items: center;
+}
+.footer-elem {
+  /* border: 2px solid orange; */
+  width: 86%;
+  max-width: 1600px;
+  padding: 120px 120px 30px 120px;
+  background-color: rgba(0, 25, 49, 1);
+  margin-top: 120px;
+}
+.footer-container {
+  display: flex;
+  /* border: 2px solid orange; */
+
+  justify-content: space-between;
+  margin-bottom: 80px;
+}
+.text-edit {
+  width: 220px;
+  height: 64px;
+  /* border: 2px solid green; */
+}
+#sample {
+  font-size: 16;
+  font-weight: 400;
+  line-height: 20px;
+
+  /* text-align: center; */
+  color: white;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+.rights {
+  color: white;
+  text-align: center;
+  margin-top: 80px;
+  /* margin-bottom: 30px; */
+  font-size: 16;
+  font-weight: 400;
+}
+#right-text {
+  margin-top: 30.5px;
+  margin-bottom: 30px;
 }
